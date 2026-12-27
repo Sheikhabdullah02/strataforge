@@ -1,4 +1,4 @@
-# Strataforge
+# Strataforge: which 3D printing settings make parts stronger
 
 Which 3D-print setting makes a part stronger? Nine compression specimens were printed with different layer heights, infills and speeds, then crushed.
 
