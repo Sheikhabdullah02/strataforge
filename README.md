@@ -34,6 +34,10 @@ python analyse.py
 | `compression-specimen.stl` | The specimen: 12.7 mm wide, 25.4 mm tall, following ASTM D695 |
 | `analyse.py` | The analysis |
 
+## Also here
+
+[**Strutwise**](strutwise/): works out the forces in a steel frame, how far it moves and which bar would buckle.
+
 ## Limits
 
 Each combination was printed once, so the test can't separate settings that affect each other. The original file didn't record the strength unit, though the values look like megapascals.
